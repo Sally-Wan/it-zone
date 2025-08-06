@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IT.ZONE</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+    }
+
+    header {
+      position: relative;
+      height: 200px;
+      background-image: url("header-bg.jpg"); /* ← صورة الخلفية */
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .header-container {
+      width: 100%;
+      max-width: 1200px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: rgba(0, 0, 0, 0.4); /* شريط شفاف */
+      border-radius: 12px;
+    }
+
+    .logo {
+      height: 60px;
+    }
+
+    .nav-menu a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .nav-menu a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header */
+    header {
+      background-color: #2f4f52;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 15px;
+    }
+   
+   
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #d1d5d8;
+    }
+
+
+    /* محتوى تجريبي تحت الهيدر */
+    .main {
+      padding: 40px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 36px;
+      color: #333;
+    }
+
+
+    .bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  opacity: 0.6;
+}
+.main {
+  position: relative;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+
+
+    .services {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 60px 40px;
+  background-color: #e5e5e5;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background: white;
+  width: 300px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.service-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid #ddd;
+}
+
+.service-card h3 {
+  font-size: 20px;
+  margin: 15px 0 10px;
+  color: #222;
+}
+
+.service-card p {
+  padding: 0 15px;
+  font-size: 14px;
+  color: #555;
+}
+.about-section {
+  background-color: #726b6b;
+  padding: 100px 70px;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 1400px;
+  margin: auto;
+  gap: 40px;
+}
+
+.about-image img {
+  width: 500px;
+  border-radius: 25px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.about-content {
+  max-width: 600px;
+}
+
+.about-content h2 {
+  font-size: 32px;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.learn-btn {
+  display: inline-block;
+  background-color: #00bcd4;
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.learn-btn:hover {
+  background-color: #0097a7;
+}
+
+.section {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  max-width: 700px;
+  margin: auto;
+  font-family: "Tahoma", sans-serif;
+  direction: ltr;
+}
+
+.section h1 {
+  color: #333;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.section p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.section img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.subheading {
+  font-size: 20px;
+  color: #222;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.learn-more {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #00bfff;
+  color: white;
+  padding: 10px 18px;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.learn-more:hover {
+  background-color: #009acd;
+}
+
+/*
+
+.support-section {
+  background-color: #f8f9fa;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}           */
+
+.content-container {
+  max-width: 600px;
+  text-align: center;
+}
+
+.content-container h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.content-container p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.learn-more-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.learn-more-btn:hover {
+  background-color: #0056b3;
+}
+
+
+
+
+/* ابدأ مشروعك */
+.project-section {
+  position: relative;
+  width: 100%;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  overflow: hidden;
+  background-color:rgba(21, 165, 141, 0.342);
+  color: white;
+}
+
+.background-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('images/anas-alshanti-feXpdV001o4-unsplash.jpg'); /* استبدل باسم الصورة */
+  background-size: cover;
+  background-position: center;
+  filter: brightness(60%);
+  z-index: 1;
+}
+
+.text-overlay {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  padding: 40px 20px;
+}
+
+.text-overlay h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.text-overlay p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.cta-button {
+  Background-color:rgba(44, 78, 73, 0.342);
+  color: white;
+  padding: 14px 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: var(--accent-dark);
+}
+
+
+
+
+
+
+
+
+.site-footer {
+  background-color: #15282c; /* نفس خلفية IT.ZONE */
+  color: #cfd8dc;
+  padding: 40px 20px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  gap: 30px;
+}
+
+.footer-column {
+  flex: 1 1 250px;
+  min-width: 200px;
+}
+
+.footer-column h3,
+.footer-column h4 {
+  color: #2c8a9d; /* لون أزرق سماوي غامق مثل العناوين في IT.ZONE */
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column a {
+  color: #cfd8dc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-column a:hover {
+  color: #2c8a9d;
+  text-decoration: underline;
+}
+
+.footer-column p {
+  margin: 8px 0;
+}
+
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <img src="images/it-zone-logo.png.png" ,  width="200px" , height="400px" alt="IT.ZONE Logo" class="logo" />
+      <nav class="nav-menu">
+        <a href="home.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="offerings.html">OFFERINGS</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="main">
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="images/video_2025-08-05_16-08-59.mp4" type="video/mp4" />
+      متصفحك لا يدعم تشغيل الفيديو.
+    </video>
+    <h1>SOFTWARE COMPANY</h1>
+  </div>
+
+  <section class="services">
+    <div class="service-card">
+      <img src="images/istockphoto-1479759169-612x612.jpg" alt="Software Development" />
+      <h3>Software Development</h3>
+      <p>
+        Tailored software solutions that meet your unique business needs.
+        Our skilled developers create robust applications to enhance
+        performance and user experience.
+      </p>
+    </div>
+  
+    <div class="service-card">
+      <img src="images/istockphoto-1385099270-612x612.jpg" alt="Website Development" />
+      <h3>Website Development</h3>
+      <p>
+        Dynamic and responsive websites built for optimal user engagement.
+        We prioritize functionality, aesthetics, and SEO best practices for your online presence.
+      </p>
+    </div>
+  
+    <div class="service-card">
+      <img src="images/istockphoto-1443560890-612x612.jpg" alt="Digital Marketing" /> 
+      <h3>Digital Marketing</h3>
+      <p>
+        Strategic digital campaigns to elevate brand visibility, drive traffic,
+        and increase conversions using modern marketing tools and platforms.
+      </p>
+    </div>
+  </section>
+  
+  <section class="about-section">
+    <div class="about-container">
+      <div class="about-image">
+        <img src="images/fotis-fotopoulos-6sAl6aQ4OWI-unsplash.jpg" alt="About IT-ZONE" />
+      </div>
+      <div class="about-content">
+        <h2>Discover the Vision<br>Behind IT-ZONE</h2>
+        <p>
+          With extensive experience in the tech industry, IT-ZONE has successfully tackled
+          complex software challenges across diverse sectors. Our expertise encompasses a wide
+          range of innovative solutions that empower businesses to meet their evolving needs.
+        </p>
+        <p>
+          Adopting the latest technologies, we ensure our clients stay ahead in an ever-changing
+          digital landscape. Through strategic partnerships, we continually enhance our capabilities,
+          positioning ourselves as industry leaders.
+        </p>
+        <a href="about.html" class="learn-btn">Learn More</a>
+      </div>
+    </div>
+  </section>
+  
+  <div class="section">
+    <h1>Why choose IT-ZONE for your needs?</h1>
+    <p>We distinguish ourselves by innovation, quality, and customer-centered services. Our commitment ensures projects are delivered on time and within budget.</p>
+    <img src="images/istockphoto-1979289147-612x612.jpg" alt="Typing on keyboard">
+    <div class="subheading">Quality Commitment</div>
+    <p>At IT-ZONE, quality isn't just a goal—it's a promise. Our precise processes ensure smooth project execution, always on schedule.</p>
+    <a href="offerings.html" class="learn-more">Learn More</a>
+  </div>
+  
+<!---  <section class="support-section">  
+      <div class="content-container">
+      <h2>Exceptional Customer Support</h2>
+      <p>We provide top-tier assistance to ensure your experience is smooth, enjoyable, and reliable. Our team is always here to help.</p>
+      <a href="offerings.html" class="learn-more-btn">Learn More</a>
+      </div>
+      </section> -->
+
+
+
+  <section class="project-section">
+    <div class="background-image"></div>
+    <div class="text-overlay">
+      <h1>Start Your Project Today</h1>
+      <p>Let's work together to bring your ideas to life. Contact us for a consultation and discover how we can help you succeed.</p>
+      <a href="contact.html" class="cta-button">Get Started</a>
+    </div>
+    
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>IT.ZONE</h3>
+        <p>&copy; 2025 IT-ZONE. All rights reserved.</p><br>
+        <p><img src="logo.png" alt="IT.ZONE Logo" class="logo" /></p>
+      </div>
+  
+      <div class="footer-column">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="offerings.html">Offerings</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+  
+      <div class="footer-column">
+        <h4>Contact</h4>
+        <p><strong>Phone:</strong> <a href="https://wa.me/35795530211">+357 95 530211</a></p>
+        <p><strong>Email:</strong> <a href="mailto:ceo@it-zone.co">ceo@it-zone.co</a></p>
+        <p><strong>Address:</strong> Cyprus ,UAE (Dubai) </p>
+      </div>
+    </div>
+  </footer>
+  
+    
+
+</body>
+
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - IT.ZONE</title>
+  <style>
+
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+    }
+
+    header {
+      position: relative;
+      height: 200px;
+      background-image: url("header-bg.jpg"); /* ← صورة الخلفية */
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .header-container {
+      width: 100%;
+      max-width: 1200px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: rgba(0, 0, 0, 0.4); /* شريط شفاف */
+      border-radius: 12px;
+    }
+
+    .logo {
+      height: 60px;
+    }
+
+    .nav-menu a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .nav-menu a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header */
+    header {
+      background-color: #2f4f52;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 15px;
+    }
+   
+   
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #d1d5d8;
+    }
+
+    .contact-section {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      padding: 60px 40px;
+      background-color: #585c5f;
+      color: #f5f5f5;
+    }
+
+    .contact-info, .contact-form {
+      background-color: #404345;
+      border-radius: 12px;
+      padding: 30px 25px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      width: 350px;
+    }
+
+    .contact-info h2, .contact-form h2 {
+      margin-bottom: 20px;
+      font-size: 20px;
+      border-bottom: 1px solid #777;
+      padding-bottom: 10px;
+    }
+
+    .contact-info ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .contact-info li {
+      margin-bottom: 15px;
+      font-size: 15px;
+    }
+
+    .contact-info li span {
+      font-weight: bold;
+      display: inline-block;
+      width: 80px;
+    }
+
+    .contact-info a {
+      color: #00c3ff;
+      text-decoration: none;
+    }
+
+    .contact-form form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      margin-bottom: 15px;
+      padding: 10px;
+      font-size: 14px;
+      border-radius: 6px;
+      border: none;
+      background-color: #e7e7e7;
+      color: #000;
+    }
+
+    .contact-form textarea {
+      resize: vertical;
+      height: 100px;
+    }
+
+    .contact-form button {
+      padding: 12px;
+      background-color: #00c3ff;
+      border: none;
+      color: white;
+      font-size: 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .contact-form button:hover {
+      background-color: #009ec5;
+    }
+
+    @media (max-width: 768px) {
+      .contact-section {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .contact-info, .contact-form {
+        width: 90%;
+      }
+    }
+
+    
+
+    .site-footer {
+  background-color: #15282c; /* نفس خلفية IT.ZONE */
+  color: #cfd8dc;
+  padding: 40px 20px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  gap: 30px;
+}
+
+.footer-column {
+  flex: 1 1 250px;
+  min-width: 200px;
+}
+
+.footer-column h3,
+.footer-column h4 {
+  color: #2c8a9d; /* لون أزرق سماوي غامق مثل العناوين في IT.ZONE */
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column a {
+  color: #cfd8dc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-column a:hover {
+  color: #2c8a9d;
+  text-decoration: underline;
+}
+
+.footer-column p {
+  margin: 8px 0;
+}
+
+
+
+  </style>
+</head>
+<body>
+
+ <!-- Header -->
+ <header>
+  <div class="header-container">
+    <img src="images/it-zone-logo.png.png" alt="IT.ZONE Logo" class="logo" />
+    <nav class="nav-menu">
+      <a href="home.html">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="offerings.html">OFFERINGS</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+  </div>
+</header>
+
+  <section class="contact-section">
+
+    <!-- معلومات الاتصال يسار -->
+    <div class="contact-info">
+      <h2>Contact Info</h2>
+      <ul>
+        <li><span>Address:</span> <img src="https://flagcdn.com/w40/cy.png" alt="Cyprus" width="20" height="14"> Cyprus, <img src="https://flagcdn.com/w40/ae.png" alt="UAE" width="20" height="14"> UAE Dubai
+        </li>
+        
+        <li><span>Phone:</span> <a href="https://wa.me/35795530211" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="16" style="vertical-align: middle; margin-right: 5px;">
+            +357 95 530211</a></li>
+        <li><span>Phone:</span> <a href="https://wa.me/35795764311" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="16" style="vertical-align: middle; margin-right: 5px;">
+            +357 95 764311</a></li>
+        <li><span>Email:</span> <a href="mailto:ceo@it-zone.co">ceo@it-zone.co</a></li>
+      </ul>
+    </div>
+
+    <!-- نموذج الاتصال يمين -->
+    <div class="contact-form">
+      <h2>Send Us a Message</h2>
+      <form>
+        <input type="text" placeholder="Full Name *" required>
+        <input type="email" placeholder="Email *" required>
+        <textarea placeholder="Message *" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+  </section>
+
+  <div style="margin-top: 0px;">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3272.0678930448727!2d33.04521591557542!3d34.67839919009239!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14e0a41b9abcb1a1%3A0xa7592cd7c5ff7a8d!2sLimassol%203036%2C%20Cyprus!5e0!3m2!1sen!2s!4v1629487656374!5m2!1sen!2s" 
+      width="100%" 
+      height="400" 
+      style="border:0; border-radius: 10px;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+  
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>IT.ZONE</h3>
+        <p>&copy; 2025 IT-ZONE. All rights reserved.</p><br>
+        <p><img src="logo.png" alt="IT.ZONE Logo" class="logo" /></p>
+      </div>
+  
+      <div class="footer-column">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="offerings.html">Offerings</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+  
+      <div class="footer-column">
+        <h4>Contact</h4>
+        <p><strong>Phone:</strong> <a href="https://wa.me/35795530211">+357 95 530211</a></p>
+        <p><strong>Email:</strong> <a href="mailto:ceo@it-zone.co">ceo@it-zone.co</a></p>
+        <p><strong>Address:</strong> Cyprus ,UAE (Dubai) </p>
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+</html>
+

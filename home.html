@@ -3,85 +3,107 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
   <title>IT.ZONE</title>
   <style>
-    * {
+    
+    *  {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
 
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f2f2f2;
-    }
 
-    header {
-      position: relative;
-      height: 200px;
-      background-image: url("header-bg.jpg"); /* ← صورة الخلفية */
-      background-size: cover;
-      background-position: center;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .header-container {
-      width: 100%;
-      max-width: 1200px;
-      padding: 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background-color: rgba(0, 0, 0, 0.4); /* شريط شفاف */
-      border-radius: 12px;
-    }
-
-    .logo {
-      height: 60px;
-    }
-
-    .nav-menu a {
-      color: white;
-      text-decoration: none;
-      margin: 0 15px;
-      font-size: 18px;
-      font-weight: bold;
-    }
-
-    .nav-menu a:hover {
-      text-decoration: underline;
-    }
-
-    /* Header */
-    header {
-      background-color: #2f4f52;
-      padding: 20px 60px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      color: white;
-    }
-
-    .logo {
-      font-size: 24px;
-      font-weight: bold;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 25px;
-      font-size: 15px;
-    }
-   
-   
     body {
       margin: 0;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: #d1d5d8;
+      background-color: #477d94;
+
+
     }
+
+/* الحاوية العامة للهيدر */
+header {
+  background: linear-gradient(135deg, #213d49, #5b9db3, #65a1bb);
+
+  background-size: 300% 300%;
+  animation: gradientMove 15s ease infinite;
+  padding: 1px 0;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(73, 66, 66, 0.2);
+}
+
+/* الحاوية الداخلية */
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* الشعار */
+.logo {
+  width: 180px;
+  height: 160px;
+  filter: drop-shadow(0 0 6px #6fffd2) drop-shadow(0 0 12px #6fffd2);
+  animation: glowPulse 3s ease-in-out infinite;
+  transition: transform 0.3s ease;
+  margin-top: -5px;
+}
+
+/* قائمة التنقل */
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 16px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #c4d3f5;
+  text-shadow:
+    0 0 5px #83f0f0,
+    0 0 10px #a0e9e9,
+    0 0 20px #e5f8f8,
+    0 0 30px #fafafa;
+}
+
+@keyframes gradientMove {
+  0% {background-position: 0% 50%;} 
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+@keyframes glowPulse {
+  0% {
+    filter: drop-shadow(0 0 6px #6fffd2) drop-shadow(0 0 12px #a1dfcb);
+  }
+  50% {
+    filter: drop-shadow(0 0 16px #9aecd2) drop-shadow(0 0 24px #85e7c8);
+  }
+  100% {
+    filter: drop-shadow(0 0 6px #41e4b0) drop-shadow(0 0 12px #6fffd2);
+  }
+}
+
+
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-menu a {
+    margin: 10px 0;
+  }
+}
 
 
     /* محتوى تجريبي تحت الهيدر */
@@ -91,9 +113,27 @@
     }
 
     h1 {
-      font-size: 36px;
-      color: #333;
-    }
+      font-size: 40px;
+      color: #ebdede;
+      text-shadow:
+    0 0 5px #2fdfdf,
+    0 0 10px #1c8686,
+    0 0 20px #00cccc,
+    0 0 30px #00bfbf;
+  
+    
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 3.2s steps(30, end) 0.2s 1 both;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 30ch; } /* عدّل 30ch حسب طول النص */
+}
+
+
 
 
     .bg-video {
@@ -122,19 +162,18 @@
   justify-content: center;
   gap: 30px;
   padding: 60px 40px;
-  background-color: #e5e5e5;
   flex-wrap: wrap;
 }
 
 .service-card {
   background: white;
-  width: 300px;
+  width: 360px;
   border-radius: 20px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   overflow: hidden;
   text-align: center;
   padding-bottom: 20px;
-  transition: transform 0.3s ease;
+  transition: transform 0.7s ease;
 }
 
 .service-card:hover {
@@ -157,10 +196,9 @@
 .service-card p {
   padding: 0 15px;
   font-size: 14px;
-  color: #555;
+  color: #161313;
 }
 .about-section {
-  background-color: #726b6b;
   padding: 100px 70px;
 }
 
@@ -175,7 +213,8 @@
 }
 
 .about-image img {
-  width: 500px;
+  width: 550px;
+  height: 400px;
   border-radius: 25px;
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
 }
@@ -187,17 +226,23 @@
 .about-content h2 {
   font-size: 32px;
   color: #111;
-  margin-bottom: 20px;
+  margin-bottom: 30px;
+  text-shadow:
+    0 0 5px #2fdfdf,
+    0 0 10px #1c8686,
+    0 0 20px #00cccc,
+    0 0 30px #00bfbf;
 }
 
 .about-content p {
-  font-size: 16px;
-  color: #444;
+  font-size: 18px;
+  color: #0a0a0a;
   line-height: 1.7;
   margin-bottom: 16px;
 }
 
 .learn-btn {
+  
   display: inline-block;
   background-color: #00bcd4;
   color: white;
@@ -206,63 +251,120 @@
   border-radius: 30px;
   font-weight: bold;
   transition: background-color 0.3s ease;
+  margin-top: 50px;
 }
 
 .learn-btn:hover {
   background-color: #0097a7;
+    box-shadow: 0 5px 15px rgba(10, 116, 218, 0.4);
+    transform: translateY(-3px);
 }
+
 
 .section {
-  background-color: #fff;
-  padding: 30px;
-  border-radius: 12px;
-  box-shadow: 0 0 15px rgba(0,0,0,0.1);
-  max-width: 700px;
-  margin: auto;
-  font-family: "Tahoma", sans-serif;
-  direction: ltr;
+    padding: 100px 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: none;
+    margin: auto;
+    
+    
+}
+.section-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column; /* ← تجعل النص والزر عموديين */
+  align-items: flex-start; /* ← محاذاة لليسار */
+  gap: 20px; /* ← مسافة بين النص والزر */
 }
 
+
 .section h1 {
-  color: #333;
-  font-size: 26px;
-  margin-bottom: 15px;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #222;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.section h1::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 60px;
+    height: 4px;
+  
+    border-radius: 2px;
 }
 
 .section p {
-  color: #666;
-  font-size: 16px;
-  line-height: 1.6;
+    color: #0e0d0d;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
 }
 
-.section img {
-  width: 100%;
-  max-width: 450px;
-  border-radius: 8px;
-  margin: 20px 0;
+/* Quality Commitment Card */
+.quality-card {
+    background: #fff;
+    padding: 20px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-top: 20px;
 }
 
-.subheading {
-  font-size: 20px;
-  color: #222;
-  margin-top: 20px;
-  font-weight: bold;
+.quality-card h3 {
+    color: #0A74DA;
+    margin-bottom: 10px;
 }
 
+/* الزر */
 .learn-more {
-  display: inline-block;
-  margin-top: 20px;
-  background-color: #00bfff;
-  color: white;
-  padding: 10px 18px;
-  text-decoration: none;
-  border-radius: 6px;
-  transition: background-color 0.3s ease;
+    display: inline-block;
+    background-color: #00bcd4;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
 }
 
 .learn-more:hover {
-  background-color: #009acd;
+    background-color: #0097a7;
+    box-shadow: 0 5px 15px rgba(10, 116, 218, 0.4);
+    transform: translateY(-3px);
 }
+
+/* الصورة */
+.section img {
+    flex: 1;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.section img:hover {
+    transform: scale(1.03);
+}
+
+/* موبايل */
+@media (max-width: 768px) {
+    .section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section h1::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
 
 /*
 
@@ -320,7 +422,8 @@
   text-align: center;
   overflow: hidden;
   background-color:rgba(21, 165, 141, 0.342);
-  color: white;
+  color: rgb(255, 255, 255);
+   
 }
 
 .background-image {
@@ -334,6 +437,7 @@
   background-position: center;
   filter: brightness(60%);
   z-index: 1;
+   opacity: 0.7;
 }
 
 .text-overlay {
@@ -344,6 +448,7 @@
 }
 
 .text-overlay h1 {
+  color: #ddd;
   font-size: 2.8rem;
   margin-bottom: 20px;
 }
@@ -355,14 +460,14 @@
 }
 
 .cta-button {
-  Background-color:rgba(44, 78, 73, 0.342);
-  color: white;
+  background-color:  rgba(37, 150, 133, 0.342); 
+  color: rgb(236, 232, 232);
   padding: 14px 30px;
   font-size: 1rem;
   border: none;
   border-radius: 8px;
   text-decoration: none;
-  transition: background-color 0.3s ease;
+  transition: background-color 0.5s ease;
 }
 
 .cta-button:hover {
@@ -372,63 +477,251 @@
 
 
 
-
-
-
-
 .site-footer {
-  background-color: #15282c; /* نفس خلفية IT.ZONE */
-  color: #cfd8dc;
+  
+  padding: 50px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #082733;
+  background-repeat: no-repeat;
+  background-position: 10% 20%, 50% 80%, 90% 30%;
+  background-size: 40px, 35px, 30px;
+  color: #fff;
   padding: 40px 20px;
-  font-size: 14px;
-  font-family: Arial, sans-serif;
+  position: relative;
 }
 
 .footer-container {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  flex-direction: row ; 
   max-width: 1200px;
   margin: auto;
-  gap: 30px;
+  gap: 40px;
 }
 
 .footer-column {
-  flex: 1 1 250px;
-  min-width: 200px;
+  flex: 1;
+  min-width: 220px;
 }
 
-.footer-column h3,
+
+
+.footer-social {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-social a {
+  color: #ffffff;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.footer-social a:hover {
+  color: #dfe9f0; /* لون عند المرور */
+  text-shadow: 2 2 10px #dbdbf1, 2 2  12px #e3e3e9;
+
+}
+
 .footer-column h4 {
-  color: #2c8a9d; /* لون أزرق سماوي غامق مثل العناوين في IT.ZONE */
+  font-size: 1.2rem;
   margin-bottom: 15px;
+  color: #f0f0f0;
+  border-bottom: 2px solid #1da1f2;
+  display: inline-block;
+  padding-bottom: 5px;
 }
 
 .footer-column ul {
   list-style: none;
   padding: 0;
-  margin: 0;
 }
 
 .footer-column ul li {
   margin-bottom: 10px;
 }
 
-.footer-column a {
-  color: #cfd8dc;
+
+.footer-column ul li a {
+  color: #ccc;
   text-decoration: none;
-  transition: color 0.3s ease;
+  transition: color 0.3s;
 }
 
-.footer-column a:hover {
-  color: #2c8a9d;
-  text-decoration: underline;
+.footer-column ul li a:hover {
+  color: #d8d8dd;
+  text-shadow: 0 0 10px #b8b9e7, 0 0 12px #adadcf; 
+
 }
 
 .footer-column p {
   margin: 8px 0;
+  color: #ccc;
+  font-size: 0.95rem;
 }
 
+.footer-column a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  color: #f1f1fa;
+  text-shadow: 0 0 10px #c9c9eb, 0 0 12px #6d6fec;
+
+}
+
+/* لتصغير الشاشات */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-social {
+    margin-top: 10px;
+  }
+}
+.footer-logo {
+  width: 140px;
+  margin-bottom: 20px;
+  animation: glow 1s infinite alternate;
+  transition: transform 3s ease;
+}
+
+@keyframes glow {
+  0% {
+    filter: drop-shadow(0 0 5px #1da1f2);
+  }
+  100% {
+    filter: drop-shadow(0 0 15px #1da1f2);
+  }
+}
+
+
+
+/* حاوية الخلفية */
+.footer-icons-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none; /* حتى لا تعيق التفاعل */
+}
+
+/* النمط العام لكل أيقونة */
+.icon {
+  color: #00cccc;
+  position: absolute;
+  opacity: 0.08;
+  width: 60px;
+  height: 60px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  animation: float 10s ease-in-out infinite;
+  filter: grayscale(100%) brightness(200%);
+}
+
+/* حركة عائمة للأيقونات */
+@keyframes float {
+  0%   { transform: translateY(0px) rotate(0deg); }
+  50%  { transform: translateY(-20px) rotate(10deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* كل أيقونة ومكانها الخاص */
+.icon.programming {
+  background-image: url('icons/programming.png');
+  top: 20%;
+  left: 22%;
+  animation-delay: 0s;
+}
+
+.icon.code {
+  background-image: url('icons/code.png');
+  top: 40%;
+  left: 90%;
+  animation-delay: 2s;
+}
+
+.icon.web-design {
+  background-image: url('icons/web-design.png');
+  top: 60%;
+  left: 30%;
+  animation-delay: 4s;
+}
+
+.icon.website {
+  background-image: url('icons/website.png');
+  top: 35%;
+  left: 50%;
+  animation-delay: 6s;
+}
+
+.icon.graph-line {
+  background-image: url('icons/graph-line.png');
+  top: 10%;
+  left: 80%;
+  animation-delay: 8s;
+}
+
+
+
+
+
+.magnetic {
+  transition: transform 0.2s ease;
+  display: inline-block;
+}
+
+.magnetic:hover {
+  transform: scale(1.05) translateY(-2px);
+}
+
+
+
+/* الحالة الابتدائية لكل العناصر */
+.rocket,
+.reveal-text,
+.float-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+/* لما العنصر يصير مرئي، تضاف هالخصائص */
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.shimmer {
+  position: relative;
+  overflow: hidden;
+  background: #155766;
+  color: white;
+}
+
+.shimmer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 150%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(194, 188, 188, 0.4), transparent);
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    left: 150%;
+  }
+}
 
   </style>
 </head>
@@ -436,23 +729,25 @@
 
   <header>
     <div class="header-container">
-      <img src="images/it-zone-logo.png.png" ,  width="200px" , height="400px" alt="IT.ZONE Logo" class="logo" />
       <nav class="nav-menu">
         <a href="home.html">HOME</a>
         <a href="about.html">ABOUT</a>
-        <a href="offerings.html">OFFERINGS</a>
+        <a href="Services.html">SERVICES</a>
         <a href="contact.html">CONTACT</a>
       </nav>
+      <img src="images/it-zone-logo.png.png" alt="IT.ZONE Logo" class="logo" />
     </div>
+    
+
   </header>
 
   <div class="main">
     <video autoplay muted loop playsinline class="bg-video">
-      <source src="images/video_2025-08-05_16-08-59.mp4" type="video/mp4" />
+      <source src="images/video_2025_08_05_16_08_59_V1.mp4_1754641834947-vmake.mp4" type="video/mp4" />
       متصفحك لا يدعم تشغيل الفيديو.
     </video>
-    <h1>SOFTWARE COMPANY</h1>
-  </div>
+    <h1> DIGITAL SOLUTIONS </h1>
+  </div> 
 
   <section class="services">
     <div class="service-card">
@@ -484,12 +779,12 @@
     </div>
   </section>
   
-  <section class="about-section">
+  <section class="about-section magnetic">
     <div class="about-container">
       <div class="about-image">
         <img src="images/fotis-fotopoulos-6sAl6aQ4OWI-unsplash.jpg" alt="About IT-ZONE" />
       </div>
-      <div class="about-content">
+      <div class="about-content ">
         <h2>Discover the Vision<br>Behind IT-ZONE</h2>
         <p>
           With extensive experience in the tech industry, IT-ZONE has successfully tackled
@@ -506,13 +801,16 @@
     </div>
   </section>
   
-  <div class="section">
-    <h1>Why choose IT-ZONE for your needs?</h1>
-    <p>We distinguish ourselves by innovation, quality, and customer-centered services. Our commitment ensures projects are delivered on time and within budget.</p>
+  <div class="section float-up">
+    <div class="section-content">
+      <h1 class="reveal-text">Why choose IT-ZONE for your needs?</h1>
+      <p>We distinguish ourselves by innovation, quality, and customer-centered services...Our commitment ensures projects are delivered on time and within budget..... At IT-ZONE, quality isn’t just a goal; it’s a guarantee. Our meticulous processes ensure your projects are delivered flawlessly and on time.
+
+        Learn More</p>
+      
+      <a href="#" class="learn-more">Learn More</a>
+    </div>
     <img src="images/istockphoto-1979289147-612x612.jpg" alt="Typing on keyboard">
-    <div class="subheading">Quality Commitment</div>
-    <p>At IT-ZONE, quality isn't just a goal—it's a promise. Our precise processes ensure smooth project execution, always on schedule.</p>
-    <a href="offerings.html" class="learn-more">Learn More</a>
   </div>
   
 <!---  <section class="support-section">  
@@ -525,7 +823,7 @@
 
 
 
-  <section class="project-section">
+  <section class="project-section shimmer">
     <div class="background-image"></div>
     <div class="text-overlay">
       <h1>Start Your Project Today</h1>
@@ -537,32 +835,66 @@
 
   <footer class="site-footer">
     <div class="footer-container">
+  
+      <!-- العمود الأول: الشعار + السوشال -->
       <div class="footer-column">
-        <h3>IT.ZONE</h3>
-        <p>&copy; 2025 IT-ZONE. All rights reserved.</p><br>
-        <p><img src="logo.png" alt="IT.ZONE Logo" class="logo" /></p>
+        <p><img src="images/it-zone-logo.png.png" alt="IT.ZONE Logo" class="footer-logo" /></p>
+  
+        <!-- السوشال جواته -->
+        <div class="footer-social">
+          <a href="https://www.facebook.com/share/1BJkMfduUA/" target="_blank" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com/it_zone.co?igsh=MWRtbXR6djc0M2IxeQ==" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
       </div>
   
+      <!-- العمود الثاني -->
       <div class="footer-column">
         <h4>Navigation</h4>
         <ul>
           <li><a href="home.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="offerings.html">Offerings</a></li>
+          <li><a href="Services.html">Services</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
   
+      <!-- العمود الثالث -->
       <div class="footer-column">
         <h4>Contact</h4>
         <p><strong>Phone:</strong> <a href="https://wa.me/35795530211">+357 95 530211</a></p>
         <p><strong>Email:</strong> <a href="mailto:ceo@it-zone.co">ceo@it-zone.co</a></p>
-        <p><strong>Address:</strong> Cyprus ,UAE (Dubai) </p>
+        <p><strong>Address:</strong> Cyprus ,UAE (Dubai)</p><br>
+        <p>&copy; 2025 IT-ZONE. All rights reserved.</p>
       </div>
+
+
     </div>
+       <!-- رموز SVG بالخلفية -->
+<div class="footer-icons-bg">
+  <div class="icon programming"></div>
+  <div class="icon code"></div>
+  <div class="icon web-design"></div>
+  <div class="icon website"></div>
+  <div class="icon graph-line"></div>
+
+</div>
   </footer>
   
-    
+
+  <script >
+  const elements = document.querySelectorAll('.rocket, .reveal-text, .float-up');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  });
+  elements.forEach(el => observer.observe(el));
+  </script>
+
 
 </body>
 
